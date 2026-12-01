@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1
+
+- Composer requirements now use version ranges for the Magento packages instead of `*`.
+- README: added the tested Magento version.
+
 ## 1.0.0
 
 First release.

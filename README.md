@@ -6,6 +6,7 @@ storefront, with Google Consent Mode v2.
 - **Module name:** `CookieScript_Banner`
 - **Composer package:** `cookiescript/module-banner`
 - **Requires:** Magento Open Source / Adobe Commerce 2.4.4 or newer, PHP 8.1 or newer
+- **Tested on:** Magento Open Source 2.4.7
 
 ## What it does
 
